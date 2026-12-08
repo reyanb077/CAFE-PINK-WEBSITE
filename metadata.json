@@ -1,0 +1,6 @@
+{
+  "name": "Cafe Pink — Hauz Khas Village",
+  "description": "Parisian-bohemian pink floral café, in-house bakery, and lakeside terrace overlooking Hauz Khas Lake in New Delhi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

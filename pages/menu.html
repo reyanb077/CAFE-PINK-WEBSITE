@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu &amp; In-House Bakery — Cafe Pink Hauz Khas Village</title>
+    <meta
+      name="description"
+      content="Explore Cafe Pink's full menu in Hauz Khas Village: iced rose lattes, raspberry macarons, Belgian waffles, wood-fired pizzas, creamy pastas, and bowls."
+    />
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/logo-crest.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,SOFT,wght@9..144,100,700..900&family=Kalam:wght@700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/tokens.css" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+  </head>
+  <body>
+    <header class="floating-nav" id="floating-nav" aria-label="Primary Navigation">
+      <a href="../index.html" class="floating-nav__logo-wrap" aria-label="Cafe Pink Home">
+        <img src="../assets/icons/logo-seal-ring.svg" alt="" class="floating-nav__ring" width="120" height="120" />
+        <img src="../assets/icons/logo-crest.svg" alt="Cafe Pink Hauz Khas" class="floating-nav__crest" width="94" height="94" />
+      </a>
+
+      <nav class="floating-nav__actions" aria-label="Page links">
+        <a href="../index.html" class="nav-medallion" aria-label="Home">
+          <img src="../assets/icons/nav-concept.svg" alt="" width="58" height="58" />
+          <span class="nav-medallion__label">Home</span>
+        </a>
+        <a href="./menu.html" class="nav-medallion" aria-label="Menu">
+          <img src="../assets/icons/nav-menu.svg" alt="" width="58" height="58" />
+          <span class="nav-medallion__label">Menu</span>
+        </a>
+        <a href="./about.html" class="nav-medallion" aria-label="Our Story">
+          <img src="../assets/icons/nav-location.svg" alt="" width="58" height="58" />
+          <span class="nav-medallion__label">Our Story</span>
+        </a>
+        <a href="./contact.html" class="nav-medallion" aria-label="Contact">
+          <img src="../assets/icons/nav-contact.svg" alt="" width="58" height="58" />
+          <span class="nav-medallion__label">Contact</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="subpage-hero">
+        <div class="subpage-hero__inner">
+          <div class="subpage-breadcrumb">
+            <a href="../index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>Menu</span>
+          </div>
+          <h1 class="section-display-title">La Carte Pink</h1>
+          <p class="subpage-hero__lead">
+            In-house Parisian patisserie, floral iced lattes, wood-fired pizzas, and Italian-Continental plates served fresh every day from 11:00 AM to 11:30 PM.
+          </p>
+        </div>
+      </section>
+
+      <section class="menu-catalog-section" aria-label="Menu Catalog">
+        <div class="menu-toolbar">
+          <div class="menu-filters" role="group" aria-label="Filter menu by category">
+            <button type="button" class="filter-btn is-active" data-filter="all">All Plates</button>
+            <button type="button" class="filter-btn" data-filter="bakery">Bakery &amp; Waffles</button>
+            <button type="button" class="filter-btn" data-filter="coffee">Coffee &amp; Coolers</button>
+            <button type="button" class="filter-btn" data-filter="italian">Pizza &amp; Pasta</button>
+            <button type="button" class="filter-btn" data-filter="burgers">Burgers &amp; Bowls</button>
+          </div>
+          <label class="sr-only" for="menu-search-input">Search menu items</label>
+          <input
+            id="menu-search-input"
+            type="search"
+            class="menu-search"
+            placeholder="Search rose latte, pizza, macarons..."
+          />
+        </div>
+
+        <div id="menu-catalog-root"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand__lockup">
+            <img src="../assets/icons/logo-crest.svg" alt="Cafe Pink crest" width="68" height="68" />
+            <span class="footer-brand__name">Cafe Pink</span>
+          </div>
+          <p class="footer-brand__desc">
+            Ground Floor, Building No. 21, Hauz Khas Village, New Delhi 110016 · Approx. ₹1,500 for two.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Pages</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="./menu.html">Full Menu &amp; Bakery</a></li>
+            <li><a href="./about.html">Our Story &amp; Interiors</a></li>
+            <li><a href="./contact.html">Visit &amp; Reservations</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Visit Us</h4>
+          <ul class="footer-links">
+            <li><a href="https://maps.app.goo.gl/Qo3hhs4i6x5HK24d6" target="_blank" rel="noopener noreferrer">Google Maps</a></li>
+            <li><a href="https://www.instagram.com/cafepink.hkv/" target="_blank" rel="noopener noreferrer">@cafepink.hkv</a></li>
+            <li><a href="tel:+919667735763">+91 96677 35763</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Cafe Pink Hauz Khas Village &copy; 2026</span>
+        <span>Open Daily · 11:00 AM – 11:30 PM</span>
+      </div>
+    </footer>
+
+    <script defer src="../js/main.js"></script>
+    <script defer src="../js/menu.js"></script>
+  </body>
+</html>

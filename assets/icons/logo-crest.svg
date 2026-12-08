@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <circle cx="100" cy="100" r="72" fill="#004F3C" stroke="#FFCADE" stroke-width="3"/>
+  <path d="M100 44c6 12 16 14 20 8-2 10-8 16-20 18-12-2-18-8-20-18 4 6 14 4 20-8z" fill="#EC85AD"/>
+  <text x="100" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-weight="800" font-size="28" letter-spacing="1">CAFE</text>
+  <text x="100" y="131" text-anchor="middle" fill="#FFCADE" font-family="Georgia, serif" font-weight="800" font-size="29" letter-spacing="2">PINK</text>
+  <text x="100" y="152" text-anchor="middle" fill="#7DD7BE" font-family="sans-serif" font-weight="600" font-size="10" letter-spacing="2.5">HAUZ KHAS</text>
+</svg>

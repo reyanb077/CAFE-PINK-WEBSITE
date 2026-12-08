@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cafe Pink — Hauz Khas Village | Parisian Café &amp; Lakeside Bakery</title>
+    <meta
+      name="description"
+      content="Cafe Pink at Building 21, Hauz Khas Village, New Delhi — Parisian-bohemian pink floral interiors, in-house bakery, artisan coffee, Italian comfort plates, and lakeside garden seating."
+    />
+    <meta property="og:title" content="Cafe Pink — Hauz Khas Village | Parisian Café &amp; Lakeside Bakery" />
+    <meta
+      property="og:description"
+      content="Blush floral arches, golden David mural, specialty rose lattes, wood-fired pizzas, and tranquil Hauz Khas lake views open daily from 11 AM to 11:30 PM."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/logo-crest.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,SOFT,wght@9..144,100,700..900&family=Kalam:wght@700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/tokens.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <!-- Floating Fixed Top Navigation -->
+    <header class="floating-nav" id="floating-nav" aria-label="Primary Navigation">
+      <a href="#hero" class="floating-nav__logo-wrap" aria-label="Cafe Pink Home">
+        <img
+          src="./assets/icons/logo-seal-ring.svg"
+          alt=""
+          class="floating-nav__ring"
+          width="120"
+          height="120"
+        />
+        <img
+          src="./assets/icons/logo-crest.svg"
+          alt="Cafe Pink Hauz Khas"
+          class="floating-nav__crest"
+          width="94"
+          height="94"
+        />
+      </a>
+
+      <nav class="floating-nav__actions" aria-label="Quick section links">
+        <a href="#concept" class="nav-medallion" aria-label="Concept">
+          <img src="./assets/icons/nav-concept.svg" alt="" width="58" height="58" />
+          <span class="nav-medallion__label">Concept</span>
+        </a>
+        <a href="#menu" class="nav-medallion" aria-label="Signature Dishes">
+          <img src="./assets/icons/nav-menu.svg" alt="" width="58" height="58" />
+          <span class="nav-medallion__label">Dishes</span>
+        </a>
+        <a href="#lieu" class="nav-medallion" aria-label="Location &amp; Hours">
+          <img src="./assets/icons/nav-location.svg" alt="" width="58" height="58" />
+          <span class="nav-medallion__label">Location</span>
+        </a>
+        <a href="#contact" class="nav-medallion" aria-label="Contact &amp; FAQ">
+          <img src="./assets/icons/nav-contact.svg" alt="" width="58" height="58" />
+          <span class="nav-medallion__label">Contact</span>
+        </a>
+        <a href="./pages/menu.html" class="nav-medallion" aria-label="Full Menu">
+          <img src="./assets/icons/nav-order.svg" alt="" width="58" height="58" />
+          <span class="nav-medallion__label">Full Menu</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Section 1: Full-Viewport Hero Slideshow + Animated Flip Headline -->
+      <section class="hero" id="hero" aria-label="Cafe Pink Showcase">
+        <div class="hero__slideshow" data-hero-slideshow>
+          <div
+            class="hero__slide is-active"
+            style="background-image: url('./assets/images/hero-interior.jpg');"
+            role="img"
+            aria-label="Cafe Pink courtyard salon with pink rattan chairs and glowing arches in Hauz Khas Village"
+          ></div>
+          <div
+            class="hero__slide"
+            style="background-image: url('./assets/images/lakeside-terrace.jpg');"
+            role="img"
+            aria-label="Cafe Pink open-air pink rattan terrace overlooking Hauz Khas Lake greenery"
+          ></div>
+          <div
+            class="hero__slide"
+            style="background-image: url('./assets/images/paris-salon.jpg');"
+            role="img"
+            aria-label="Cafe Pink Parisian blue-and-white toile salon with crystal chandelier and tree-lined glass windows"
+          ></div>
+        </div>
+        <div class="hero__scrim" aria-hidden="true"></div>
+
+        <img
+          src="./assets/icons/botanical-bloom.svg"
+          alt=""
+          class="hero__ornament"
+          width="160"
+          height="160"
+          aria-hidden="true"
+        />
+
+        <div class="hero__content">
+          <p class="hero__kicker">Building 21 · Hauz Khas Village · New Delhi</p>
+          <h1 class="hero__title" aria-label="Cafe Pink">
+            <span class="flip-line">
+              <span class="flip-line__static">C</span>
+              <span class="flip-line__slot" data-flip-group="line1">
+                <span class="flip-word is-active">afe</span>
+                <span class="flip-word">ozy</span>
+              </span>
+            </span>
+            <span class="flip-line">
+              <span class="flip-line__static">P</span>
+              <span class="flip-line__slot" data-flip-group="line2">
+                <span class="flip-word is-active">ink</span>
+                <span class="flip-word">aris</span>
+              </span>
+            </span>
+          </h1>
+          <p class="hero__sub">
+            A Parisian-bohemian pink floral sanctuary and in-house bakery tucked beside the calm waters of Hauz Khas Lake.
+          </p>
+          <div class="hero__cta-row">
+            <a href="./pages/menu.html" class="btn-pill">Menu</a>
+            <a href="./pages/contact.html" class="btn-pill btn-pill--ghost">Reserve a Table</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Concept Header Banner -->
+      <section class="concept-banner" id="concept">
+        <h2 class="section-display-title">Concept</h2>
+      </section>
+
+      <!-- Section 3: Concept Storytelling Split (Sticky Image + Remote Scroll) -->
+      <section class="concept-story" aria-label="Cafe Pink Story">
+        <!-- Desktop 2-Column Sticky Storytelling -->
+        <div class="concept-split">
+          <div class="concept-left">
+            <aside class="remote-scroll" aria-label="Story chapter navigation">
+              <button type="button" class="remote-scroll__item is-active" data-scroll-target="chapter-1" aria-label="Jump to Chapter 1">1</button>
+              <button type="button" class="remote-scroll__item" data-scroll-target="chapter-2" aria-label="Jump to Chapter 2">2</button>
+              <button type="button" class="remote-scroll__item" data-scroll-target="chapter-3" aria-label="Jump to Chapter 3">3</button>
+            </aside>
+
+            <div class="concept-chapters">
+              <article class="concept-chapter" id="chapter-1" data-chapter-index="0">
+                <h3 class="concept-chapter__heading">A Parisian-pink escape by the lake</h3>
+                <p class="concept-chapter__text">
+                  Tucked on the ground floor of <strong>Building 21, Hauz Khas Village</strong>,
+                  <a href="https://www.instagram.com/cafepink.hkv/" target="_blank" rel="noopener noreferrer">Cafe Pink</a>
+                  welcomes you beneath cascading pastel rose arches, velvet banquettes, and our signature golden mural of Michelangelo&rsquo;s David—bringing sunlit Parisian charm straight to New Delhi.
+                </p>
+                <img
+                  src="./assets/icons/botanical-bloom.svg"
+                  alt=""
+                  class="concept-chapter__sticker"
+                  data-parallax-sticker="1"
+                  aria-hidden="true"
+                />
+              </article>
+
+              <article class="concept-chapter" id="chapter-2" data-chapter-index="1">
+                <h3 class="concept-chapter__heading">Artisan bakery &amp; comfort plates</h3>
+                <p class="concept-chapter__text">
+                  From morning <strong>iced rose lattes</strong> and delicate <strong>in-house macarons</strong> to blistered wood-fired pizzas, creamy pink-sauce penne, loaded burgers, and strawberry mascarpone Belgian waffles—every plate is crafted fresh for lingering brunches and golden-hour catch-ups.
+                </p>
+                <img
+                  src="./assets/icons/botanical-leaf.svg"
+                  alt=""
+                  class="concept-chapter__sticker"
+                  data-parallax-sticker="-1"
+                  aria-hidden="true"
+                />
+              </article>
+
+              <article class="concept-chapter" id="chapter-3" data-chapter-index="2">
+                <h3 class="concept-chapter__heading">Open every day from morning to night</h3>
+                <p class="concept-chapter__text">
+                  Enjoy a relaxed, <strong>non-alcoholic café sanctuary</strong> open Monday through Sunday from <strong>11:00 AM to 11:30 PM</strong>. Step straight out onto our ground-level lakeside garden sit-out overlooking Hauz Khas Lake—no rooftop climb required.
+                </p>
+                <img
+                  src="./assets/icons/botanical-bloom.svg"
+                  alt=""
+                  class="concept-chapter__sticker"
+                  data-parallax-sticker="1"
+                  aria-hidden="true"
+                />
+              </article>
+            </div>
+          </div>
+
+          <div class="concept-right">
+            <div class="sticky-frame" aria-live="polite">
+              <img
+                src="./assets/images/paris-salon.jpg"
+                alt="Cafe Pink Parisian toile-de-jouy dining salon overlooking Hauz Khas trees"
+                class="sticky-frame__img is-active"
+                data-chapter-photo="0"
+              />
+              <img
+                src="./assets/images/mezze-platter.jpg"
+                alt="Cafe Pink tiered pink hummus mezze platter with pita and grilled paneer"
+                class="sticky-frame__img"
+                data-chapter-photo="1"
+              />
+              <img
+                src="./assets/images/lakeside-terrace.jpg"
+                alt="Cafe Pink outdoor pink rattan terrace overlooking Hauz Khas Lake"
+                class="sticky-frame__img"
+                data-chapter-photo="2"
+              />
+              <div class="sticky-frame__caption" data-chapter-caption>
+                01 · Parisian toile salon &amp; pink rattan courtyard at Building 21
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile Stacked Narrative Cards -->
+        <div class="concept-mobile">
+          <article class="concept-mobile-card">
+            <img
+              src="./assets/images/paris-salon.jpg"
+              alt="Cafe Pink Parisian toile salon overlooking Hauz Khas trees"
+            />
+            <div class="concept-mobile-card__body">
+              <h3>A Parisian-pink escape by the lake</h3>
+              <p>
+                Building 21, Hauz Khas Village—pink rattan courtyard arches, crystal chandeliers, and tall glass overlooking Hauz Khas Lake.
+              </p>
+            </div>
+          </article>
+
+          <article class="concept-mobile-card">
+            <img
+              src="./assets/images/mezze-platter.jpg"
+              alt="Cafe Pink tiered pink beetroot hummus mezze platter and grilled skewers"
+            />
+            <div class="concept-mobile-card__body">
+              <h3>Artisan bakery &amp; comfort plates</h3>
+              <p>
+                Pink hummus mezze platters, creamy penne arrabbiata, steamed dimsum, sizzling brownies, and botanical berry coolers.
+              </p>
+            </div>
+          </article>
+
+          <article class="concept-mobile-card">
+            <img
+              src="./assets/images/lakeside-terrace.jpg"
+              alt="Cafe Pink outdoor pink rattan seating overlooking Hauz Khas Lake"
+            />
+            <div class="concept-mobile-card__body">
+              <h3>Open every day from 11 AM to 11:30 PM</h3>
+              <p>
+                A relaxed, sober café atmosphere open Monday to Sunday with open-air pink rattan terrace seating.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 4: Menu Kinetic Marquee & Dish Showcase -->
+      <section class="menu-marquee-section" id="menu" aria-label="Menu Highlights">
+        <div class="marquee-rows" data-marquee-container>
+          <div class="marquee-track" data-marquee-dir="1">
+            <a href="./pages/menu.html?cat=bakery" class="marquee-word">Rose Latte</a>
+            <span class="marquee-sep" aria-hidden="true"></span>
+            <a href="./pages/menu.html?cat=bakery" class="marquee-word marquee-word--accent">Raspberry Macarons</a>
+            <span class="marquee-sep" aria-hidden="true"></span>
+            <a href="./pages/menu.html?cat=bakery" class="marquee-word">Belgian Waffles</a>
+            <span class="marquee-sep" aria-hidden="true"></span>
+            <a href="./pages/menu.html?cat=bakery" class="marquee-word marquee-word--accent">Rose Latte</a>
+          </div>
+
+          <div class="marquee-track" data-marquee-dir="-1">
+            <a href="./pages/menu.html?cat=coffee" class="marquee-word marquee-word--accent">Hibiscus Cooler</a>
+            <span class="marquee-sep" aria-hidden="true"></span>
+            <a href="./pages/menu.html?cat=italian" class="marquee-word">Pink Sauce Penne</a>
+            <span class="marquee-sep" aria-hidden="true"></span>
+            <a href="./pages/menu.html?cat=coffee" class="marquee-word marquee-word--accent">Belgian Shake</a>
+            <span class="marquee-sep" aria-hidden="true"></span>
+            <a href="./pages/menu.html?cat=italian" class="marquee-word">Wood-Fired Pizza</a>
+          </div>
+
+          <div class="marquee-track" data-marquee-dir="1">
+            <a href="./pages/menu.html?cat=italian" class="marquee-word">Truffle Alfredo</a>
+            <span class="marquee-sep" aria-hidden="true"></span>
+            <a href="./pages/menu.html?cat=burgers" class="marquee-word marquee-word--accent">Peri Peri Burger</a>
+            <span class="marquee-sep" aria-hidden="true"></span>
+            <a href="./pages/menu.html?cat=bakery" class="marquee-word">Butter Croissant</a>
+            <span class="marquee-sep" aria-hidden="true"></span>
+            <a href="./pages/menu.html?cat=burgers" class="marquee-word marquee-word--accent">Asian Rice Bowl</a>
+          </div>
+
+          <div class="marquee-track" data-marquee-dir="-1">
+            <a href="./pages/menu.html" class="marquee-word marquee-word--accent">In-House Bakery</a>
+            <span class="marquee-sep" aria-hidden="true"></span>
+            <a href="./pages/menu.html" class="marquee-word">Lakeside Brunch</a>
+            <span class="marquee-sep" aria-hidden="true"></span>
+            <a href="./pages/menu.html" class="marquee-word marquee-word--accent">Artisan Coffee</a>
+            <span class="marquee-sep" aria-hidden="true"></span>
+            <a href="./pages/menu.html" class="marquee-word">Parisian Sweets</a>
+          </div>
+        </div>
+
+        <div class="dish-strip">
+          <a href="./pages/menu.html?cat=italian" class="dish-card">
+            <img
+              src="./assets/images/mezze-platter.jpg"
+              alt="Cafe Pink signature tiered pink hummus mezze platter"
+              loading="lazy"
+            />
+            <div class="dish-card__overlay">
+              <span class="dish-card__title">Pink Hummus Mezze Tower</span>
+              <span class="dish-card__meta">Shareables · ₹645</span>
+            </div>
+          </a>
+
+          <a href="./pages/menu.html?cat=italian" class="dish-card">
+            <img
+              src="./assets/images/penne-pasta.jpg"
+              alt="Creamy penne pasta served with toasted garlic bread at Cafe Pink"
+              loading="lazy"
+            />
+            <div class="dish-card__overlay">
+              <span class="dish-card__title">Penne Arrabbiata &amp; Toast</span>
+              <span class="dish-card__meta">Italian Kitchen · ₹545</span>
+            </div>
+          </a>
+
+          <a href="./pages/menu.html?cat=burgers" class="dish-card">
+            <img
+              src="./assets/images/cafe-pink-sliders.jpg"
+              alt="Mini brioche sliders and fries served on Cafe Pink paper"
+              loading="lazy"
+            />
+            <div class="dish-card__overlay">
+              <span class="dish-card__title">Signature Trio Sliders</span>
+              <span class="dish-card__meta">All-Day Bites · ₹465</span>
+            </div>
+          </a>
+
+          <a href="./pages/menu.html?cat=coffee" class="dish-card">
+            <img
+              src="./assets/images/berry-mocktail.jpg"
+              alt="Cafe Pink sparkling berry martini cooler"
+              loading="lazy"
+            />
+            <div class="dish-card__overlay">
+              <span class="dish-card__title">Blush Berry Fizz</span>
+              <span class="dish-card__meta">Sober Bar · ₹325</span>
+            </div>
+          </a>
+
+          <a href="./pages/menu.html?cat=bakery" class="dish-card">
+            <img
+              src="./assets/images/sizzling-brownie.jpg"
+              alt="Sizzling dark chocolate brownie topped with vanilla ice cream at Cafe Pink"
+              loading="lazy"
+            />
+            <div class="dish-card__overlay">
+              <span class="dish-card__title">Sizzling Chocolate Brownie</span>
+              <span class="dish-card__meta">Desserts · ₹395</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="menu-marquee-cta">
+          <a href="./pages/menu.html" class="btn-pill">Explore Full Menu</a>
+        </div>
+      </section>
+
+      <!-- Animated Ocean Wave Divider: Blush -> Emerald -->
+      <div class="ocean-divider" aria-hidden="true">
+        <div class="wave-strip wave-strip--emerald"></div>
+      </div>
+
+      <!-- Section 5: Location, Hours Expanding Cards & Venue Carousel -->
+      <section class="location-section" id="lieu" aria-label="Location and Hours">
+        <h2 class="section-display-title">Location</h2>
+
+        <div class="expanding-cards" data-expanding-cards>
+          <article class="exp-card exp-card--rose is-active" tabindex="0" role="button" aria-expanded="true">
+            <span class="exp-card__vertical-title">Address &amp; Lake View</span>
+            <div class="exp-card__body">
+              <p class="exp-card__eyebrow">Hauz Khas Village · New Delhi</p>
+              <h3 class="exp-card__heading">Ground Floor, Building No. 21</h3>
+              <div class="exp-card__details">
+                <div>
+                  <span class="exp-detail__label">Street Address</span>
+                  <span class="exp-detail__value">Building No. 21, Ground Floor, Hauz Khas Village, New Delhi 110016</span>
+                </div>
+                <div>
+                  <span class="exp-detail__label">Setting</span>
+                  <span class="exp-detail__value">Indoor pink floral dining room &amp; direct ground-level lakeside garden sit-out overlooking Hauz Khas Lake</span>
+                </div>
+                <div>
+                  <span class="exp-detail__label">Nearest Metro</span>
+                  <span class="exp-detail__value">Hauz Khas (Yellow &amp; Magenta Line) · Green Park (Yellow Line)</span>
+                </div>
+              </div>
+              <div class="exp-card__actions">
+                <a
+                  href="https://maps.app.goo.gl/Qo3hhs4i6x5HK24d6"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="exp-btn"
+                >
+                  Open in Google Maps
+                </a>
+                <a href="./pages/contact.html" class="exp-btn">Plan Your Visit</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="exp-card exp-card--blush" tabindex="0" role="button" aria-expanded="false">
+            <span class="exp-card__vertical-title">Hours &amp; Dining Info</span>
+            <div class="exp-card__body">
+              <p class="exp-card__eyebrow">Open All Week</p>
+              <h3 class="exp-card__heading">Monday – Sunday · 11:00 AM to 11:30 PM</h3>
+              <div class="exp-card__details">
+                <div>
+                  <span class="exp-detail__label">Daily Hours</span>
+                  <span class="exp-detail__value">11:00 AM – 11:30 PM (Kitchen &amp; Bakery open all day)</span>
+                </div>
+                <div>
+                  <span class="exp-detail__label">Phone &amp; Bookings</span>
+                  <span class="exp-detail__value"><a href="tel:+919667735763">+91 96677 35763</a></span>
+                </div>
+                <div>
+                  <span class="exp-detail__label">Atmosphere &amp; Cost</span>
+                  <span class="exp-detail__value">100% Non-Alcoholic Café · Approx. ₹1,500 for two</span>
+                </div>
+              </div>
+              <div class="exp-card__actions">
+                <a href="tel:+919667735763" class="exp-btn">Call Cafe Pink</a>
+                <a href="./pages/menu.html" class="exp-btn">Browse Menu</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 2-Up Venue Carousel -->
+        <div class="venue-carousel" data-carousel>
+          <button type="button" class="carousel-btn carousel-btn--prev" data-carousel-prev aria-label="Previous photo">&#8592;</button>
+          <div class="venue-carousel__viewport">
+            <div class="venue-carousel__track" data-carousel-track>
+              <figure class="venue-slide" data-lightbox-src="./assets/images/hero-interior.jpg" data-lightbox-caption="Pink rattan courtyard with illuminated arches and neon Rang-e-Mohabbat wall">
+                <img src="./assets/images/hero-interior.jpg" alt="Cafe Pink courtyard with pink rattan armchairs and white lattice arches" loading="lazy" />
+                <figcaption class="venue-slide__label">Courtyard &amp; Pink Rattan Lounge</figcaption>
+              </figure>
+              <figure class="venue-slide" data-lightbox-src="./assets/images/lakeside-terrace.jpg" data-lightbox-caption="Daytime open-air terrace overlooking the lush greenery of Hauz Khas Lake">
+                <img src="./assets/images/lakeside-terrace.jpg" alt="Cafe Pink daytime lakeside terrace with pink rattan chairs" loading="lazy" />
+                <figcaption class="venue-slide__label">Hauz Khas Lakeside Terrace</figcaption>
+              </figure>
+              <figure class="venue-slide" data-lightbox-src="./assets/images/paris-salon.jpg" data-lightbox-caption="Blue-and-white Parisian toile dining room with floor-to-ceiling tree views">
+                <img src="./assets/images/paris-salon.jpg" alt="Cafe Pink Parisian toile salon with crystal chandelier" loading="lazy" />
+                <figcaption class="venue-slide__label">The Parisian Toile Salon</figcaption>
+              </figure>
+              <figure class="venue-slide" data-lightbox-src="./assets/images/terrace-evening.jpg" data-lightbox-caption="Evening terrace beneath fairy lights and neon Jheel-e-Noor">
+                <img src="./assets/images/terrace-evening.jpg" alt="Cafe Pink evening terrace lit with overhead fairy lights" loading="lazy" />
+                <figcaption class="venue-slide__label">Fairy-Lit Evening Terrace</figcaption>
+              </figure>
+            </div>
+          </div>
+          <button type="button" class="carousel-btn carousel-btn--next" data-carousel-next aria-label="Next photo">&#8594;</button>
+        </div>
+      </section>
+
+      <!-- Section 6: Instagram Tilted Polaroid Showcase -->
+      <section class="instagram-section" id="instagram" aria-label="Instagram Community">
+        <h2 class="section-display-title">Instagram</h2>
+
+        <div class="ig-collage">
+          <a
+            href="https://www.instagram.com/cafepink.hkv/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="ig-card ig-card--left"
+          >
+            <img
+              src="./assets/images/terrace-evening.jpg"
+              alt="Cafe Pink fairy-lit terrace at dusk in Hauz Khas Village"
+              class="ig-card__photo"
+              loading="lazy"
+            />
+          </a>
+
+          <div class="ig-card ig-card--center">
+            <img
+              src="./assets/icons/logo-crest.svg"
+              alt="Cafe Pink Hauz Khas Badge"
+              class="ig-card__badge"
+              width="140"
+              height="140"
+            />
+            <a
+              href="https://www.instagram.com/cafepink.hkv/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ig-card__handle"
+            >
+              @cafepink.hkv
+            </a>
+            <p class="ig-card__sub">
+              Daily bakes, lakeside sunsets, and pink floral corners in Hauz Khas Village.
+            </p>
+            <a
+              href="https://www.instagram.com/cafepink.hkv/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-shimmer"
+            >
+              Follow
+            </a>
+          </div>
+
+          <a
+            href="https://www.instagram.com/cafepink.hkv/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="ig-card ig-card--right"
+          >
+            <img
+              src="./assets/images/blueberry-cooler.jpg"
+              alt="Iced blueberry rosemary botanical cooler at Cafe Pink"
+              class="ig-card__photo"
+              loading="lazy"
+            />
+          </a>
+        </div>
+      </section>
+
+      <!-- Animated Ocean Wave Divider: Aqua/Pink -> Blush Contact -->
+      <div class="ocean-divider" aria-hidden="true">
+        <div class="wave-strip wave-strip--blush"></div>
+      </div>
+
+      <!-- Section 7: Contact & FAQ Split -->
+      <section class="contact-section" id="contact" aria-label="Contact and FAQ">
+        <h2 class="section-display-title">Contact</h2>
+
+        <div class="contact-grid">
+          <!-- FAQ Card -->
+          <div class="faq-panel">
+            <h3 class="faq-panel__title">FAQ</h3>
+            <div class="faq-list" data-faq-accordion>
+              <div class="faq-item is-open">
+                <button type="button" class="faq-trigger" aria-expanded="true">
+                  <span>Do I need a reservation or can I walk in?</span>
+                  <span class="faq-trigger__icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-content">
+                  <div class="faq-content__inner">
+                    <p>Walk-ins are always welcome! For golden-hour lakeside tables, birthdays, or groups of 5+ guests, we recommend reserving ahead via our form or calling +91 96677 35763.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Is Cafe Pink a sober / non-alcoholic café?</span>
+                  <span class="faq-trigger__icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-content">
+                  <div class="faq-content__inner">
+                    <p>Yes, Cafe Pink is a 100% non-alcoholic café focused on specialty coffee, floral mocktails, creamy shakes, artisan bakes, and fresh comfort dining.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Do you offer vegetarian &amp; eggless bakery items?</span>
+                  <span class="faq-trigger__icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-content">
+                  <div class="faq-content__inner">
+                    <p>Yes! A large share of our pizzas, pastas, burgers, waffles, and in-house bakery pastries are vegetarian, with daily eggless dessert options available.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Do you have outdoor lakeside seating?</span>
+                  <span class="faq-trigger__icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-content">
+                  <div class="faq-content__inner">
+                    <p>Yes—since we are located on the ground floor of Building 21, our garden terrace opens directly onto views of Hauz Khas Lake with cushioned rattan seating.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>What are your opening hours and average cost?</span>
+                  <span class="faq-trigger__icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-content">
+                  <div class="faq-content__inner">
+                    <p>We are open Monday through Sunday from 11:00 AM to 11:30 PM. Average cost for two guests is approximately ₹1,500.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Can we host intimate celebrations or photoshoots?</span>
+                  <span class="faq-trigger__icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-content">
+                  <div class="faq-content__inner">
+                    <p>Absolutely! We host bridal showers, birthday brunches, and private table decor. Send us your preferred date and guest count using the inquiry form.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Multi-Step Inquiry Form Card -->
+          <div class="form-panel">
+            <div>
+              <p class="form-panel__lead">
+                Questions, table requests, or private brunch celebrations—send us a note below
+              </p>
+
+              <div class="form-steps-indicator" aria-label="Form progress">
+                <div class="step-indicator is-active" data-step-badge="1">
+                  <span class="step-indicator__circle">1</span>
+                  <span>Your Details</span>
+                </div>
+                <span class="step-divider" aria-hidden="true"></span>
+                <div class="step-indicator" data-step-badge="2">
+                  <span class="step-indicator__circle">2</span>
+                  <span>Visit &amp; Message</span>
+                </div>
+              </div>
+
+              <form id="contact-multistep-form" novalidate>
+                <div class="form-step is-active" data-form-step="1">
+                  <div class="form-row-2">
+                    <div class="field">
+                      <label for="c-first-name">First Name *</label>
+                      <input id="c-first-name" name="firstName" type="text" placeholder="Aarav" required />
+                    </div>
+                    <div class="field">
+                      <label for="c-last-name">Last Name</label>
+                      <input id="c-last-name" name="lastName" type="text" placeholder="Sharma" />
+                    </div>
+                  </div>
+
+                  <div class="field">
+                    <label for="c-phone">Phone / WhatsApp *</label>
+                    <input id="c-phone" name="phone" type="tel" placeholder="+91 98765 43210" required />
+                  </div>
+
+                  <div class="field">
+                    <label for="c-email">Email Address *</label>
+                    <input id="c-email" name="email" type="email" placeholder="you@example.com" required />
+                  </div>
+
+                  <p class="form-error" data-form-error="1" role="alert"></p>
+
+                  <div class="form-actions">
+                    <button type="button" class="btn-form" data-next-step>Next</button>
+                  </div>
+                </div>
+
+                <div class="form-step" data-form-step="2">
+                  <div class="form-row-2">
+                    <div class="field">
+                      <label for="c-seating">Preferred Seating</label>
+                      <select id="c-seating" name="seating">
+                        <option value="Lakeside Terrace">Lakeside Terrace</option>
+                        <option value="Indoor Floral Arch">Indoor Floral Arch</option>
+                        <option value="Golden Mural Corner">Golden Mural Corner</option>
+                      </select>
+                    </div>
+                    <div class="field">
+                      <label for="c-guests">Party Size</label>
+                      <select id="c-guests" name="guests">
+                        <option value="2 Guests">2 Guests</option>
+                        <option value="3-4 Guests">3–4 Guests</option>
+                        <option value="5-8 Guests">5–8 Guests</option>
+                        <option value="Private Celebration">Private Celebration (8+)</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="field">
+                    <label for="c-message">Message *</label>
+                    <textarea
+                      id="c-message"
+                      name="message"
+                      rows="4"
+                      placeholder="Preferred date, time, or bakery celebration notes..."
+                      required
+                    ></textarea>
+                  </div>
+
+                  <p class="form-error" data-form-error="2" role="alert"></p>
+
+                  <div class="form-actions">
+                    <button type="button" class="btn-form btn-form--secondary" data-prev-step>Previous</button>
+                    <button type="submit" class="btn-form">Send Message</button>
+                  </div>
+                </div>
+              </form>
+
+              <div class="form-success" id="form-success" aria-live="polite">
+                <h3>Merci! Note received.</h3>
+                <p>
+                  Thank you, <strong data-success-name>Guest</strong>. Our Cafe Pink team at Building 21 will reply shortly, or reach us directly on <a href="tel:+919667735763" style="text-decoration:underline;color:#00966c;">+91 96677 35763</a>.
+                </p>
+                <button type="button" class="btn-form" style="margin-top:14px;max-width:240px;" data-reset-form>
+                  Send Another Note
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Section 8: Footer -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand__lockup">
+            <img src="./assets/icons/logo-crest.svg" alt="Cafe Pink crest" width="68" height="68" />
+            <span class="footer-brand__name">Cafe Pink</span>
+          </div>
+          <p class="footer-brand__desc">
+            Ground Floor, Building No. 21, Hauz Khas Village, New Delhi 110016. Open daily 11:00 AM – 11:30 PM.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./pages/menu.html">Full Menu &amp; Bakery</a></li>
+            <li><a href="./pages/about.html">Our Story &amp; Interiors</a></li>
+            <li><a href="./pages/contact.html">Visit &amp; Reservations</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Connect</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.instagram.com/cafepink.hkv/" target="_blank" rel="noopener noreferrer">Instagram (@cafepink.hkv)</a></li>
+            <li><a href="https://maps.app.goo.gl/Qo3hhs4i6x5HK24d6" target="_blank" rel="noopener noreferrer">Google Maps Directions</a></li>
+            <li><a href="tel:+919667735763">+91 96677 35763</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Cafe Pink Hauz Khas Village &copy; 2026</span>
+        <span>Parisian-Bohemian Café · In-House Bakery · Lakeside Terrace</span>
+      </div>
+    </footer>
+
+    <!-- Venue Photo Lightbox -->
+    <div class="lightbox" id="venue-lightbox" role="dialog" aria-modal="true" aria-label="Photo Preview">
+      <figure class="lightbox__figure">
+        <button type="button" class="lightbox__close" data-lightbox-close aria-label="Close preview">&times;</button>
+        <img src="" alt="" class="lightbox__img" data-lightbox-img />
+        <figcaption class="lightbox__caption" data-lightbox-title></figcaption>
+      </figure>
+    </div>
+
+    <script defer src="./js/main.js"></script>
+  </body>
+</html>
