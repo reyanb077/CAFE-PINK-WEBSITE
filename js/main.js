@@ -347,6 +347,15 @@
       const firstName = contactForm.querySelector('[name="firstName"]')?.value.trim() || "Guest";
       if (successName) successName.textContent = firstName;
 
+      const text = Array.from(new FormData(contactForm)).map(([k, v]) => k + ": " + v).join("\n");
+      const url = "https://wa.me/919667735763?text=" + encodeURIComponent(text);
+      window.open(url, "_blank", "noopener");
+      if (successBox) {
+        const p = successBox.querySelector("p");
+        p.innerHTML = 'Your request is not sent until you press send in WhatsApp. <a target="_blank" rel="noopener">Open WhatsApp</a> or call +91 96677 35763.';
+        p.querySelector("a").href = url;
+      }
+
       contactForm.style.display = "none";
       if (successBox) successBox.classList.add("is-visible");
     });

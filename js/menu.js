@@ -60,7 +60,7 @@
         {
           name: "Cafe Pink Iced Rose Latte",
           price: "₹340",
-          desc: "Double espresso layered over chilled milk, organic Damascus rose reduction, and dried rose petals.",
+          desc: "Double espresso layered over chilled milk, rose syrup, and dried rose petals.",
           meta: "Specialty Coffee · Iced or Hot"
         },
         {
@@ -97,7 +97,7 @@
         {
           name: "Classic Margherita Wood-Fired Pizza",
           price: "₹595",
-          desc: "Blistered 48-hour fermented crust with crushed tomatoes, fior di latte mozzarella, fresh basil, and cold-pressed olive oil.",
+          desc: "Thin crust with crushed tomatoes, fior di latte mozzarella, fresh basil, and cold-pressed olive oil.",
           meta: "Veg · Hand-Stretched"
         }
       ]
